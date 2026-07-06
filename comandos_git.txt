@@ -1,0 +1,27 @@
+Comandos
+
+1. git --version
+   - Definición breve: Se muestra la version que esta instalada en el comptutador.
+   - Ejemplo de uso: git --version
+
+2. git init
+   - Definición breve: Utilizamos la carpeta seleccionada como repositorio.
+   - Ejemplo de uso: git init
+
+3. git add
+   - Definición breve: Agregamos los archivos seleccionados al repositorio.
+   - Ejemplo de uso: git add . (agrega todos los archivos)
+
+4. git commit
+   - Definición breve: Creamos un mensaje de edición para mantener registro.
+   - Ejemplo de uso: git commit -m "Primer commit"
+
+5. git status
+   - Definición breve: Se muestra el estado del repositorio.
+   - Ejemplo de uso: git status
+
+
+Flujo típico de trabajo es:
+git add .
+git commit -m "mensaje"
+git status
